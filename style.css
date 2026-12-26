@@ -1,0 +1,22 @@
+body {
+  background-color: #eeeeee;
+  font-family: Arial, sans-serif;
+  direction: rtl;
+}
+
+.container {
+  width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  background-color: white;
+  text-align: center;
+  border-radius: 10px;
+}
+
+h1 {
+  color: blue;
+}
+
+p {
+  font-size: 20px;
+}
